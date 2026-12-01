@@ -1,0 +1,11 @@
+Audit,Result
+Total event records,710405
+Total sessions,49606
+Sessions with purchases,5464
+Sessions with events after first purchase,3585
+Sessions with views at or after purchase,3576
+Sessions with carts at or after purchase,688
+Sessions with multiple purchase events,1215
+Purchase value mismatches,0
+Sessions above 99th duration percentile,497
+Prior order mismatches,0

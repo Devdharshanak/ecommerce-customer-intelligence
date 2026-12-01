@@ -1,0 +1,6 @@
+Analysis,Metric,Value
+Classification,Random Forest F1 Score,0.503872437357631
+Classification,Random Forest ROC AUC,0.8204628808462053
+Regression,Random Forest MAE,189.7994473096925
+Regression,Random Forest RMSE,436.5418535305887
+Regression,Random Forest R2,0.5425660044561416

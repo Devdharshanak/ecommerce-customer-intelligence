@@ -1,0 +1,67 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Dataset files
+dataset/raw/
+dataset/processed/*.csv
+
+# Generated outputs
+outputs/eda/
+outputs/metrics/
+outputs/metrics_corrected/
+outputs/metrics_leakage_safe/
+outputs/validation/
+outputs/validation_corrected/
+outputs/error_analysis/
+outputs/prediction_leakage_audit/
+
+# Model files
+outputs/models/
+outputs/models_corrected/
+outputs/models_leakage_safe/
+
+# Temporary files
+*.log
+.DS_Store
+
+# Raw and processed datasets
+dataset/raw/
+dataset/processed/*.csv
+
+# Trained machine learning models
+outputs/models/
+outputs/models_corrected/
+outputs/models_leakage_safe/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Temporary files
+*.log
+.DS_Store
+
+
+
